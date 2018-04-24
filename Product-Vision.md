@@ -12,6 +12,6 @@ The New Recruit:
   Ready to help,  it can be intimidating not knowing what to expect.  We provide cheat sheets to get them up and running with standard work,  and an easy way to reach out and ask questions that come up.
 
 At a high level our capabilities include
-[Recruitment]
-[Task Definition]
-[Assignment Tracking]
+* Recruitment
+* Task Definition
+* Assignment Tracking
